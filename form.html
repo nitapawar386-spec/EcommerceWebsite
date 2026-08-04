@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Preliminary Information Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    h2 {
+      text-align: center;
+      text-transform: uppercase;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+    th, td {
+      border: 1px solid #000;
+      padding: 8px;
+      text-align: left;
+    }
+    .signature-table td {
+      height: 50px;
+    }
+    .logo {
+      display: block;
+      margin: 0 auto 20px auto;
+      max-width: 200px;
+    }
+    .error {
+      color: red;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Logo image -->
+  <img src="C:/Users/Nita/Documents/GT.jpeg" alt="GT Logo" class="logo">
+
+  <h2>Preliminary Information Form</h2>
+  <form id="infoForm">
+
+    <table>
+      <tr>
+        <th>Master ID / Appointment No.:</th>
+        <td><input type="text" name="appointment_no" required></td>
+      </tr>
+      <tr>
+        <td>Course Interest:</td>
+        <td><input type="text" name="course_interest" required></td>     
+      </tr>
+      <tr>
+        <td>Venture:</td>
+        <td>
+          <label><input type="checkbox" name="venture" value="GA"> GA</label>
+          <label><input type="checkbox" name="venture" value="GT"> GT</label>
+        </td>
+      </tr>
+      <tr>
+        <td>Gender:</td>
+        <td>
+          <label><input type="radio" name="gender" value="Male" required> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="3">Candidate's Name:</td>
+        <td><input type="text" name="first_name" placeholder="First" required></td>
+      </tr>
+      <tr>
+        <td><input type="text" name="middle_name" placeholder="Middle"></td>
+      </tr>
+      <tr>
+        <td><input type="text" name="surname" placeholder="Surname" required></td>
+      </tr>
+      <tr>
+        <td rowspan="2">Residential Address:</td>
+        <td><input type="text" name="house_no" placeholder="Flat / Apartment / House No." required></td>
+      </tr>
+      <tr>
+        <td><input type="text" name="society" placeholder="Society / Building Name"></td>
+      </tr>
+      <tr>
+        <td>Locality / Road / Sector No:</td>
+        <td><input type="text" name="locality" required></td>
+      </tr>
+      <tr>
+        <td>City:</td>
+        <td><input type="text" name="city" required></td>
+      </tr>
+      <tr>
+        <td>Pin Code:</td>
+        <td><input type="text" name="pincode" pattern="\\d{6}" required> <span class="error">6 digits</span></td>
+      </tr>
+      <tr>
+        <td>State:</td>
+        <td><input type="text" name="state" required></td>
+      </tr>
+    </table>
+
+    <p>Telephone: Home (STD Code) <input type="text" name="home_phone"></p>
+    <p>Mobile: <input type="text" name="mobile" pattern="\\d{10}" required> <span class="error">10 digits</span></p>
+    <p>Email ID: <input type="email" name="email" required></p>
+    <p>Date of Birth: <input type="date" name="dob" required></p>
+    <p>Age in Years: <input type="number" name="age" min="10" max="100" required></p>
+
+    <h3>Academic Qualifications</h3>
+    <table>
+      <tr>
+        <th>Level</th>
+        <th>School / College</th>
+        <th>Stream</th>
+        <th>Year / Medium</th>
+      </tr>
+      <tr>
+        <td>12th</td>
+        <td><input type="text" name="school_12" required></td>
+        <td><input type="text" name="stream_12" required></td>
+        <td><input type="text" name="year_12" required></td>
+      </tr>
+      <tr>
+        <td>Diploma</td>
+        <td><input type="text" name="college_dip"></td>
+        <td><input type="text" name="stream_dip"></td>
+        <td><input type="text" name="year_dip"></td>
+      </tr>
+    </table>
+
+    <h3>How did you come to know about the Institute?</h3>
+    <label><input type="checkbox" name="source" value="Newspaper"> Newspaper</label>
+    <label><input type="checkbox" name="source" value="TV Channel"> TV Channel</label>
+    <label><input type="checkbox" name="source" value="Relatives"> From Relatives</label>
+    <label><input type="checkbox" name="source" value="Friend"> Through a Friend</label>
+    <label><input type="checkbox" name="source" value="Other"> Other: <input type="text" name="source_other"></label><br>
+    <label><input type="checkbox" name="source" value="Seminar"> Attended Seminar / Workshop</label>
+    <label><input type="checkbox" name="source" value="School"> School</label>
+    <label><input type="checkbox" name="source" value="College"> College</label>
+    <label><input type="checkbox" name="source" value="Online"> Online Advertisement</label>
+    <label><input type="checkbox" name="source" value="Events"> Events / Activities</label>
+    <label><input type="checkbox" name="source" value="Hoarding"> Hoarding / Kiosk</label>
+
+    <h3>Friends Interested in Career</h3>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Contact No.</th>
+        <th>Occupation</th>
+      </tr>
+      <tr>
+        <td><input type="text" name="friend1_name"></td>
+        <td><input type="text" name="friend1_contact"></td>
+        <td><input type="text" name="friend1_occupation"></td>
+      </tr>
+      <tr>
+        <td><input type="text" name="friend2_name"></td>
+        <td><input type="text" name="friend2_contact"></td>
+        <td><input type="text" name="friend2_occupation"></td>
+      </tr>
+    </table>
+
+    <table class="signature-table">
+      <tr>
+        <th>Place:</th>
+        <td><input type="text" name="place" required></td>
+        <th>Date:</th>
+        <td><input type="date" name="date" required></td>
+      </tr>
+      <tr>
+        <td>Candidate's Signature:</td>
+        <td></td>
+        <td>Counselor's Signature:</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Presenter's Signature:</td>
+        <td></td>
+        <td>Centre Head's Signature:</td>
+        <td></td>
+      </tr>
+    </table>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <script>
+    document.getElementById("infoForm").addEventListener("submit", function(event) {
+      let form = event.target;
+      let mobile = form.mobile.value;
+      let age = form.age.value;
+
+      // Validate mobile number length
+      if (!/^\d{10}$/.test(mobile)) {
+        alert("Mobile number must be exactly 10 digits.");
+        event.preventDefault();
+        return;
+      }
+
+      // Validate age range
+      if (age < 10 || age > 100) {
+        alert("Age must be between 10 and 100.");
+        event.preventDefault();
+        return;
+      }
+
+      alert("Form submitted successfully!");
+    });
+  </script>
+
+</body>
+</html>
